@@ -480,7 +480,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf6a/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjZhOjE3OTYxMjIwNzU1Nzc6Y2RubGl2ZXR2LnR2OjZlNTA2MmU5Yzk5ODA1OWEuYzE3MThiZWRlN2VjOGE2MTc3OWI4NWI3ZWIwYmU1ZDIwZjQ0NjA0N2JjNzU1OTU3ZWJlYjM5ZTllYTcwY2I5NA"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf6a/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjZhOjE3OTYyMDQ2NTI2NjQ6Y2RubGl2ZXR2LnR2OjZhODBmMzFhOTliNmEzYTkuOTE1NTE2NjE0MWZkMDE3NWE0Yzk0YzdjMzMxNGVhODExY2UxMTM1YmQyMjQ5NzU2ODMyYTVkM2Q5NjM4MmE2Yg"
  },
  {
   "name": "ABC WBAY-TV (1080p) [Geo-blocked]",
@@ -697,7 +697,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf6b/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjZiOjE3OTYxMjIwNzU5MjE6Y2RubGl2ZXR2LnR2OmM2ZmJkYmNhYjY1NzUyODguOTI4Zjc3YzY3NTUzZWU0ZWY3NjA5ZDk1OWZhOGMwZjkyNDlkNTZmZDQ2MjRiZjFlMDdiZWVlNDIwNjAwZWY5Mg"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf6b/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjZiOjE3OTYyMDQ2NTMwODc6Y2RubGl2ZXR2LnR2OmIxNDQ4ZmYyNjY3MTdkYzUuZjFhOWEyODBjMDU2MTkxOWY1ZTVkMzAwYzVjMTcwMTdkZTljZjIzYzNhYzkwOTgxZGEyYTBhZjk4OTE4NDU3OA"
  },
  {
   "name": "Access 19 (1080p)",
@@ -1075,7 +1075,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ced8/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWQ4OjE3OTYxMjIwNjgwMTc6Y2RubGl2ZXR2LnR2OjI4MjIzODZiZmJmOGQ3MzIuYjMyYTg2ZmFmMzBmMjE5NGIxM2M5Zjg0Y2Y1MzkyNzVlYTAyMGUzNTk5MjZmOGNmZjViYTI0NDQ5YmM5Y2YyNw"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ced8/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWQ4OjE3OTYyMDQ2NDM1NTE6Y2RubGl2ZXR2LnR2OmY4YTgzOTc2Njg1NjBhMDUuMjMyMmI2ZmNkZDQ2MjdmZTdiYmJhNGMzMTU4YjQ0YjQ5MmIxMzQ4YWE0YjFkNzRkM2FkOGEzMjM2NWU4MGU1OA"
  },
  {
   "name": "Always Funny Videos (720p)",
@@ -1632,13 +1632,22 @@
   "url": "https://livestream.telvue.com/billerica1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8"
  },
  {
+  "name": "Baywatch",
+  "id": "Baywatch.us@US",
+  "logo": "https://i.imgur.com/c2esKHg.png",
+  "categories": [
+   "Series"
+  ],
+  "url": "https://jmp2.uk/plu-62bdae69a47b6c00076af298.m3u8"
+ },
+ {
   "name": "BBC America US",
   "id": "",
   "logo": "",
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d0a3/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMGEzOjE3OTYxMjIwODA3OTQ6Y2RubGl2ZXR2LnR2OmQ5MTlkYmIwZmZlY2MwODIuYzI4MThmYjVkZDI5ZjdhYzg2MzNiOTlmNDk2MzFlMGU4ZGRjOTQ5ZWU4NGY0MmQ4ODQ3YTc3MTk1NGJlOTI4Yg"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d0a3/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMGEzOjE3OTYyMDQ2NTg4Mjc6Y2RubGl2ZXR2LnR2OmYyN2ZkMjI0MjZjOTViOGYuMjEzZjFiOGFmMzcwYjAyNWM1YmFiZjY5Y2I2NjRhZGU4NTZjNzliMzdjNDA2YzVhOGRlZTFlNGZkNzE3ZmYzZA"
  },
  {
   "name": "BBC Drama US (1080p)",
@@ -1675,15 +1684,6 @@
    "Lifestyle"
   ],
   "url": "https://d11r33s5i066xh.cloudfront.net/playlist.m3u8"
- },
- {
-  "name": "BBC Kids (720p)",
-  "id": "BBCKids.us@SD",
-  "logo": "https://i.imgur.com/vKUD64a.png",
-  "categories": [
-   "Kids"
-  ],
-  "url": "https://dmr1h4skdal9h.cloudfront.net/playlist.m3u8"
  },
  {
   "name": "Beach TV Florida & Alabama (720p)",
@@ -1728,7 +1728,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ceea/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWVhOjE3OTYxMjIwNjgzNzI6Y2RubGl2ZXR2LnR2OmY2OGJhNDY2YTc1OGVjZmUuMzJkMjY0MTlmYThhOTdkMjgzOGNhOGE5ZmJlOTg3Y2UwOGQzMDI2MzA0MTlhNjU1YmNiOGJhMzFhYTYxMDk0Nw"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ceea/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWVhOjE3OTYyMDQ2NDQwMjc6Y2RubGl2ZXR2LnR2OmI1YzZkYzVhYzYyN2ZiYmIuYzQwZmQ3NjE1NmQwZDcyMTliYzZlMTFmZTI5Y2IwNGMzY2RjMmU5MjQ4ODcyMTU2NjM4OGRhNGE3Y2E1MTlkMA"
  },
  {
   "name": "beIN Sports USA (576p)",
@@ -1764,7 +1764,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ceec/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWVjOjE3OTYxMjIwNjg3NDQ6Y2RubGl2ZXR2LnR2Ojk3MjEyYWRhZjU1OGVjY2MuYjg0MWJjNjQ1N2MwNzZiMjViNzAyMzdjYjk5ZDkxN2JlZWYyNTQ0MzgzOTZkMzc2MjhlMjhkMWNmZDI5MjQ3MA"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ceec/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWVjOjE3OTYyMDQ2NDQ0ODc6Y2RubGl2ZXR2LnR2OjBjNDcxM2ZkMmE3ZjRiMTkuMGY0NWI0MjJkNzgwODY4ZjZhMzNmYjQ2NTk4OWU5ZjFiZGI3YmU3MzA3Y2RiYWQzYWRkNWIxNWY1OTk4Zjc1ZQ"
  },
  {
   "name": "BEK News (720p)",
@@ -1872,7 +1872,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cdd7/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZGQ3OjE3OTYxMjIwNjYyMDg6Y2RubGl2ZXR2LnR2OjJiMWNlNjE1YTQ1YWJkMGYuZmFkYTY0Nzk1MDk1MWMxZjFmNzAxM2UwYTQzYTcxYWY3NjQ0NWU4YzYzNzg5YTg5ZTJkNjc0ZTA4MWRiNjIxMQ"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cdd7/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZGQ3OjE3OTYyMDQ2NDEzNTg6Y2RubGl2ZXR2LnR2OjA0MTY4OTRjOTNmNDFlMWMuOTM5NWM0MzFmODI1YWU2YjdiNjIzM2FjNmY4Mzg2MTNkNjNjYzQ1MDE5M2U0NzZkOGQxZjY0M2E0NTg5YTZkMA"
  },
  {
   "name": "BET Visionaries",
@@ -2645,7 +2645,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cef4/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWY0OjE3OTYxMjIwNjkxMTE6Y2RubGl2ZXR2LnR2OjYxODlmOWNlOGYzODcwN2UuYWI3NTUzYTEyZTkxMzRkYjY4YzM2ODZiZmRhZjA4NjFlOGNmOWZiOThlN2JmN2NkNDAzMzNjNGFhZjUzZmU4OQ"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cef4/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWY0OjE3OTYyMDQ2NDQ5MzY6Y2RubGl2ZXR2LnR2OjQ1NTMzMDc5ODA2MmFlZjEuZWIwMTU1MzdhOGVkYTM4NzRkM2NhMjgxMzA2NWQ4MjRlNTc3YjRmNTJjN2FjOGY2MWQ4ZmMxMWI3YzIzMDNmMw"
  },
  {
   "name": "CBS Sports HQ (720p)",
@@ -2663,7 +2663,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf91/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjkxOjE3OTYxMjIwNzY2MDc6Y2RubGl2ZXR2LnR2OjkyMTY4ZTFmODlmNjZiZmEuZjU0ZmU4NDgyMjA0ODg5NDJmNmRiNDE4OTFjN2JmMGU3NDMwZTI4ZjE1Y2I0Yzc5ODAwMjNjNzU5ZWYyMTk2NQ"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf91/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjkxOjE3OTYyMDQ2NTM4OTY6Y2RubGl2ZXR2LnR2OjUyN2EzMjcyNjE2ZDIwYmMuZmFlM2NmMjUyNDg0ZjI4YjFkOTg3ODYxZGNlYjhlNjc4ZjlhYTRlMDU2M2U5MWJiODc5NThiMGFmMmY3MWM3OA"
  },
  {
   "name": "CBS WANF (1080p) [Geo-blocked]",
@@ -2907,7 +2907,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d280/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMjgwOjE3OTYxMjIwODE0ODQ6Y2RubGl2ZXR2LnR2OjYwYzgyNTM3NTFhM2M5OGQuYjk4MmNhMTVlZjczMjM4MWFmNzdlYmZkZDg1NTIxZjQ3NzVlM2E5OWM0MDE0NGQxYzJkOWY0YTIyYmI2Mjk5MQ"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d280/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMjgwOjE3OTYyMDQ2NTk2Mjc6Y2RubGl2ZXR2LnR2OjRlMmUyYWY1MGYzZTlhOGUuMjdkZTYxZGZkNDk3NWQ0NmEwY2FhZDI1Mjg0NWQzOWY4MjI0M2FlOTFmMmNkMWI5ZTYwZGNmYzU4MTYyMDNiNA"
  },
  {
   "name": "Choppertown (720p)",
@@ -3360,7 +3360,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d2bc/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMmJjOjE3OTYxMjIwODIxNzk6Y2RubGl2ZXR2LnR2OjM2MzRmNjBiZTZjYzdmOWMuZTNiNGZmZjRjNGQ2NzcyNThlNDhlMzE3Mjg4YzExZDlmNzkxYzRkOGViOTM3MWQ0YmJhYmViNjk1OGIxYTgwYw"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d2bc/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMmJjOjE3OTYyMDQ2NjA0MzY6Y2RubGl2ZXR2LnR2OjE1NTliMTk0N2Q4MGYxY2EuOGJmODFiZDE4ODMxZDA2YjBmNDRkNTk1NjY3ZjBiM2JlODgzMDFjZDUwMjk3MzA5OTEwNDc1ZjY5MzI1Yzk2OQ"
  },
  {
   "name": "CNN (720p)",
@@ -3498,6 +3498,15 @@
   "url": "https://reflect-tacm.cablecast.tv/live-3/live/live.m3u8"
  },
  {
+  "name": "Concert Channel (720p)",
+  "id": "ConcertChannel.us@SD",
+  "logo": "https://i.imgur.com/u2irADf.png",
+  "categories": [
+   "Music"
+  ],
+  "url": "http://45.167.1.138:8000/play/a04i"
+ },
+ {
   "name": "Concord TV (720p)",
   "id": "ConcordTV.us@SD",
   "logo": "https://i.imgur.com/1vh2a3H.png",
@@ -3532,6 +3541,15 @@
    "Cooking"
   ],
   "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=46"
+ },
+ {
+  "name": "Cops",
+  "id": "Cops.us@SD",
+  "logo": "https://i.imgur.com/J3XO6V2.png",
+  "categories": [
+   "Series"
+  ],
+  "url": "https://jmp2.uk/plu-6400bc50953da40008b94668.m3u8"
  },
  {
   "name": "Cornerstone TV (720p)",
@@ -3948,13 +3966,13 @@
   "url": "https://amg00627-banijaygroup-dealornodeal-samsungau-si7xg.amagi.tv/playlist/amg00627-banijaygroup-dealornodeal-samsungau/playlist.m3u8"
  },
  {
-  "name": "Degrassi (720p)",
+  "name": "Degrassi",
   "id": "Degrassi.us@US",
   "logo": "https://i.imgur.com/vhSzfDC.png",
   "categories": [
    "Series"
   ],
-  "url": "https://d3537vnymvfque.cloudfront.net/playlist.m3u8"
+  "url": "https://jmp2.uk/plu-62bdaf3470f09a000714a2f6.m3u8"
  },
  {
   "name": "Denver 8 TV (720p)",
@@ -4081,7 +4099,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d042/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMDQyOjE3OTYxMjIwNzkwNDc6Y2RubGl2ZXR2LnR2OmQ5YzM5NzY1NTBjZGY5OWMuMGM2ZWUwNTllMzE4YTNmOTExNWNmMDJjOGI4YWNlMjdiNjI3MzcxNjg2Y2I0MDI1YjI0OTkwY2MyNDFmNjg4Mw"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d042/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMDQyOjE3OTYyMDQ2NTY3Mzk6Y2RubGl2ZXR2LnR2OmNjY2M4YzZhOGI1OTQ2YTcuZGQxMzczYmQwZjM2NjEwZjg0OTAxMzZjYWY3ODU4NzUyMjE3ZjRmZmU3YzhmNzhjMGQyN2Y0NzBjN2I3OGUwNA"
  },
  {
   "name": "Disney Junior (United States) (480p)",
@@ -4375,22 +4393,22 @@
   "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
  },
  {
-  "name": "ESPN 2 (United States) HD (720p)",
-  "id": "ESPN2.us@HD",
-  "logo": "https://i.imgur.com/00tsvjE.png",
-  "categories": [
-   "Sports"
-  ],
-  "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
- },
- {
   "name": "ESPN 2 FHD US",
   "id": "",
   "logo": "",
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cef7/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWY3OjE3OTYxMjIwNjk0NzU6Y2RubGl2ZXR2LnR2OjU3MjdjYzc3YzE0Nzk3ZmIuMDYwZjRmMGNjZjQ0NmM0ZGZjNGVkMDQ5NGQ1NGIwMjI4MWZiMDdmYjdmZWM5MDkwNGRjODc0Yzk2YWM2OGZiMg"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cef7/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWY3OjE3OTYyMDQ2NDU0MTY6Y2RubGl2ZXR2LnR2OjY5MmVhZjE0ZWFiYTRjOWUuY2I0MTFmMjQ4NzhmMjJjZTZjNWI1OTdmZDU1Mzg5OThmMzNkNDg2N2ZlMTdhODk2MGIwZjJmZTRmOTQ0OGMwNw"
+ },
+ {
+  "name": "ESPN 2 HD (720p)",
+  "id": "ESPN2.us@HD",
+  "logo": "https://i.imgur.com/00tsvjE.png",
+  "categories": [
+   "Sports"
+  ],
+  "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
  },
  {
   "name": "ESPN Deportes HD (720p)",
@@ -4408,7 +4426,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d2cb/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMmNiOjE3OTYxMjIwODI1NDU6Y2RubGl2ZXR2LnR2OjY5OGU2MjljODJkMjZjODAuMTU2MWIwYzAwMzUzYmUxNDU1N2VjZDIyNzljNTc5MjVkNDM1OWNiZTg2NmI2OTRmZTVjNDFlNDFhNDBmMDFkZQ"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d2cb/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMmNiOjE3OTYyMDQ2NjA4NTE6Y2RubGl2ZXR2LnR2OjM1NjAwNDZlZjVhZmUzZWUuOTQ0NTI4ZDc0ZDFmODY0MmVkODU1ZjUwMDI5MWJhODc3YzVjZmRhZjAyMDc2OWY5MTRiMDJmOWVjMGM2MWQ4NQ"
  },
  {
   "name": "ESPN HD US",
@@ -4417,7 +4435,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cefc/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWZjOjE3OTYxMjIwNjk4MzQ6Y2RubGl2ZXR2LnR2OmJiYTJjMjZjNzA2ZjM4MWIuYTBlNmM4ZGQzZTBhNTMxYzc3OGU5YzRkNzVlOGY3NzI2Y2Y1NzZlZTcwY2Q0MTdjNzQ3MDFmYzY2ZjAyOTc0OA"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cefc/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWZjOjE3OTYyMDQ2NDU4NTg6Y2RubGl2ZXR2LnR2OmZlNWYzZmI1YzFjOWU0NTAuYzIwMzZhYjg3OTgwNGRlNmYwZTdkZDk3NTA4NzBlMTJhMGYzMWM1MzAzYTE3OGYxZmNiY2M0OGJjMmI2MDQxOA"
  },
  {
   "name": "ESPN News FHD US",
@@ -4426,7 +4444,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cefd/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWZkOjE3OTYxMjIwNzAxOTQ6Y2RubGl2ZXR2LnR2OmQ5NjI0MTk1NTljZWIwOTMuZDlkZWEwZDAyM2U2Y2IxNWI4NDVhNmNiNzRhMzQ3NWU1OTk4MjUzZTlmZTcwYmQ0ZDEzOGY1NDcyYmVlMWQwNA"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cefd/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWZkOjE3OTYyMDQ2NDYyNjA6Y2RubGl2ZXR2LnR2OmQ1OGNmMzgzZjMyNTNiM2QuMjg3MDFiMjMwNmViMmJlYWY3OThiYTRlZDgzMzNiNWJmMzZjZTIwNzI0ODM3NmFjNDgyYTUxNjJkZTY3Yjk0Nw"
  },
  {
   "name": "ESPN SEC Network US",
@@ -4435,7 +4453,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d2cc/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMmNjOjE3OTYxMjIwODI4OTg6Y2RubGl2ZXR2LnR2Ojc5NGI2YTRmZDk0YzgwMmYuMjlkN2NkZDJhNDUyMDAyNjNiODFlYTg5M2FhYmVmMTY5NjYxNDc2YTAyZmU1MjBiZDkzMTJhNWY4YjgxYTZlYQ"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d2cc/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMmNjOjE3OTYyMDQ2NjEyNTg6Y2RubGl2ZXR2LnR2OjUyMjNmMTZlMDUyYzJlZmEuZmEyOGEzNjg1YzViYjg3N2JiOGVkYjE3M2I5MDQwMmEwMTc3YzYxNWY0Y2ZhNzhhNzNlZWUwOTBiOGEwYjdiMA"
  },
  {
   "name": "ESPN U FHD US",
@@ -4444,7 +4462,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ceff/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWZmOjE3OTYxMjIwNzA1NTg6Y2RubGl2ZXR2LnR2OjUyMWUxMDhmMGEzMDVhOTkuODcxMWFhMGRmODkwZDc3YzlkYmRjZTRjNjVhOTM1NjUwNWJiNWI0MGNkN2FiZWQ0M2NmM2QzNWZjYzAzYmZlOA"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ceff/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWZmOjE3OTYyMDQ2NDY3MDI6Y2RubGl2ZXR2LnR2OmE3Njc2OWY3YjI0ODgyY2UuMWJhNWNlMGRhMmVhNWNjY2IyZmEzYzg3ZTJmMWI3N2JjYWJhNjdjZjQ4NWE5N2UzNzE0YmM3NzlkZjk3MTBkYw"
  },
  {
   "name": "ESPNU HD (720p)",
@@ -5058,7 +5076,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf21/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjIxOjE3OTYxMjIwNzA5MjU6Y2RubGl2ZXR2LnR2OmRkYTc4NjYzZTYwMmM4Y2UuNmQ4NGU5Mzc0OGIxODBlOTBlNTZhNTBiZWMzMDJkMTZjMzI0MzE0ZTI5MDExYjNiYzgxMDcwMjQ1OWJkODljYw"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf21/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjIxOjE3OTYyMDQ2NDcxMTE6Y2RubGl2ZXR2LnR2OjQ5OTViYjc4ZmRkMjJiMTYuYjgxMzQyOWZmYzBjNDhiMGNhM2FlNmMwNDZiM2FhNzRhNDdhZDIyM2EzOGRkZmU5M2EyMmI0MTI2MmZkMjlkOA"
  },
  {
   "name": "Fox News Channel (1080p)",
@@ -5085,7 +5103,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ce02/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZTAyOjE3OTYxMjIwNjY1NzA6Y2RubGl2ZXR2LnR2OmVjYWE2ODlmNGI5YTAxNzguYzZhYjA2ZDRlNjQwNzYyNTcxNWI1ZGYxZmJjY2FhYTk0ZmM4OGQ2MWFlMDIyN2QwYWMxMWZlYTVjNjY4MTAzMw"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ce02/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZTAyOjE3OTYyMDQ2NDE4MTg6Y2RubGl2ZXR2LnR2OjU2YWY1YWM4YjMyNTMzNWYuYzExNThkY2FjYWYwMDYxNmU5MmQ1MTMxZGVhZTA2MmQwMjIyOTAxNjUyOGM3MjNlNjU5MDJiYzg0YWUyZDBhOQ"
  },
  {
   "name": "Fox Soul (1080p)",
@@ -5112,7 +5130,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf23/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjIzOjE3OTYxMjIwNzEyOTA6Y2RubGl2ZXR2LnR2OjM4MTc4OWJhYTk4YTc3MmQuZTczYjkzOWEyZmQ2ZWZmNmI5ODM1ODZiM2I0MmFhZDhiZDIwNDE3ZDhmMDhkMjRkMjlhNGQ1M2E0NTJjZDU4ZQ"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf23/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjIzOjE3OTYyMDQ2NDc1NzA6Y2RubGl2ZXR2LnR2OjQ5OGJhNzVkOTQ1MDEyYTguZDI0MDFlOTI3YThlNWE4MGM0MjJhZDIzNWQxZTczMjJlNjA4NjgzODM5YjlkNDBmMDNiNTZkOGJiMTFmNGRkNw"
  },
  {
   "name": "Fox Sports 2 (720p)",
@@ -5130,7 +5148,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf26/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjI2OjE3OTYxMjIwNzE2NTE6Y2RubGl2ZXR2LnR2OjcyN2M2ZWM4MWQzNDA3M2YuOWNjMTJlZDVkNmU3MmNhYzgxYzFlNDE4MGUxNjM5YzI0NDBkMzViZTI4ODMzMmY3NmFkMGI2MTk3ZGJhZDA2MQ"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf26/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjI2OjE3OTYyMDQ2NDgwMjI6Y2RubGl2ZXR2LnR2Ojk5Y2U4ODlkOGI2OTQ5N2MuODA2NGUwMjEyMWI4NzQ5MGEwN2IyYzRmNmMwMzA4ODk1ZGY1ZjczN2ZlODZhMGZhOGRkOTljNDM1ZGZiZjUwZQ"
  },
  {
   "name": "FOX US",
@@ -5139,7 +5157,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cfae/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZmFlOjE3OTYxMjIwNzY5Njg6Y2RubGl2ZXR2LnR2OmFlN2EzYTk5MzE1ODM3ZWYuZjBhMzM1MTQxNGZmNThlYmZjNGFiNmQ1NzU5MjgyZGQ1NDJmMDA2ODdmNDhlZGIzNzc2MWIzNzE5ZTdmOTVmMg"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cfae/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZmFlOjE3OTYyMDQ2NTQyOTU6Y2RubGl2ZXR2LnR2OjkzZWI0Nzk5MzU3OWQ4YzkuMWNiZWNhZmU4Nzg3OGQ1ZmRjOGIxZjUzODZiNTE5MWRlMGNjMTFhZWZkYjI2ZjJjYWE3OGYzYjE1MDgxZjAyNg"
  },
  {
   "name": "Fox Weather (1080p)",
@@ -5527,7 +5545,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf2d/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjJkOjE3OTYxMjIwNzE5OTc6Y2RubGl2ZXR2LnR2OjkyZDIzNjJjYmE3N2U5MDUuZTdjZWUxZDM0MjdmYmMyZTk4M2JkMzg1N2FmM2ViZTczOGFiYTZkODFhNGRmYzMzYzRlZTRmMWNhMzZhMmE4MA"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf2d/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjJkOjE3OTYyMDQ2NDg0MzA6Y2RubGl2ZXR2LnR2OjEzNDZkMDQxZWVmMmY0ZWMuMWZhYTU0OThjMjc1NDYzN2EzOGM0ZjhkMjRjMzZlOWMxYTM0MmQzNDkzNTA4NGM1MGY2ZDU1ZDczZWFiOTQzNA"
  },
  {
   "name": "GoodLife 45 (720p) [Not 24/7]",
@@ -5644,7 +5662,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ce10/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZTEwOjE3OTYxMjIwNjY5MzI6Y2RubGl2ZXR2LnR2OmFlMTQzMWNjMDAwOWQ5ZWQuMWNlZWM2NDIxODBmNTZmZjBlMTk0Yzk0MmIyZjMzYjk5YjE1OTlhMzdkNzA3NjAzY2RmY2I3MDViY2IyYWE5NA"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ce10/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZTEwOjE3OTYyMDQ2NDIyNjI6Y2RubGl2ZXR2LnR2OjU5ZTc0YmY1Y2FjMGY3ZWEuZjY2MWRjYTkwNmJiMDYyMjNhMjM0N2MxODAyYjlhNzdmZThlNjUyYTdmNWYyNWRlZjU3NmJhYWZjZDdiMzNjMg"
  },
  {
   "name": "Hallmark Movies & More (1080p)",
@@ -5875,7 +5893,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cfc6/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZmM2OjE3OTYxMjIwNzczMTE6Y2RubGl2ZXR2LnR2OmMyMjA0ZTA0YmE5NGZmZTkuMTcwZGI4NDkyOTU2OGYzNThiODFiYTE4MzZmYTlkMWFiY2YxYTQ1ZjY5YjMwMjk5Nzk3ODdlZDdiNTE2ZTI2NA"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cfc6/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZmM2OjE3OTYyMDQ2NTQ3Mzk6Y2RubGl2ZXR2LnR2OmMxNmMyMmE1ZGVjMjAzOTAuZGIwNGZkZTQwMzgxNjIzODM4ZjRmZGI4OGY3MjkzZTY5MTgzZGNjNWZhYTZmZjdiMDA3NjVkNDI0ZWYwMjk5NQ"
  },
  {
   "name": "HKTV (1080p) [Geo-blocked]",
@@ -6259,6 +6277,15 @@
   "url": "https://iranefardalive.com/stream/live.m3u8"
  },
  {
+  "name": "Iron Chef",
+  "id": "IronChef.us@US",
+  "logo": "https://i.imgur.com/rk7fMNe.png",
+  "categories": [
+   "Series"
+  ],
+  "url": "https://jmp2.uk/plu-682b385876963fba9abf0f26.m3u8"
+ },
+ {
   "name": "It Is Written TV (1080p)",
   "id": "ItIsWrittenTV.us@SD",
   "logo": "https://i.imgur.com/0jgzoSF.png",
@@ -6519,16 +6546,16 @@
   "categories": [
    "Kids"
   ],
-  "url": "https://d24p9tv2w5yorn.cloudfront.net/vod.m3u8"
+  "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=13171"
  },
  {
-  "name": "Kevin Hart's LOL! Network (720p)",
+  "name": "Kevin Hart's LOL! Network (1080p) [Geo-blocked]",
   "id": "KevinHartsLOLNetwork.us@SD",
   "logo": "https://i.imgur.com/Tiy3Ur2.png",
   "categories": [
    "Comedy"
   ],
-  "url": "https://d1kt53vrikzr5o.cloudfront.net/v1/lol_lolnetwork_5/samsungheadend_us/latest/main/hls/playlist.m3u8"
+  "url": "https://amg00375-amg00375c14-vizio-us-9816.playouts.now.amagi.tv/playlist.m3u8"
  },
  {
   "name": "KFON TV (720p) [Geo-blocked]",
@@ -6881,7 +6908,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ceae/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWFlOjE3OTYxMjIwNjc2NDk6Y2RubGl2ZXR2LnR2OjQ2N2I2ZDkyYzVhMzA1NWEuNTkwMzQ3YjUxZTIzZDc2MWYyMGYwMmRhNjNkNjRkNmI2MWViNzFiZjc5YzAxN2U3YTZhNTlkYzQ1ZTJjMDg0ZQ"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ceae/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWFlOjE3OTYyMDQ2NDMxMTY6Y2RubGl2ZXR2LnR2OjlmMzI1N2NhMDZkZjM5MDAuNGI4NjQwOTg5MDlmNGMwMWE4NDRkNjliOTM0ZDUwZWJiODA3ZGQxNjMxN2RiZWM1ZjJkMGJhZTFkNTgxMTZjOA"
  },
  {
   "name": "LifevisionTV (406p) [Not 24/7]",
@@ -7315,7 +7342,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf2f/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjJmOjE3OTYxMjIwNzIzNTc6Y2RubGl2ZXR2LnR2OmUyZmYzMGQ0NzlkMzRkYzguYmY3MGY2ZTA4NTM5ODYwMGY0NWE3NTIxZDdmOWQwN2JmMTg3NmUyYzA3YTllNzQ1NGI3YjVmZDkwY2IwMzIwZA"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf2f/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjJmOjE3OTYyMDQ2NDg4MzE6Y2RubGl2ZXR2LnR2OjEyZWQyMjVjNTQ3NmVmM2UuODZlOGNjMDE5MDg0YTg5NzAyMDM3M2VhNjJkYjAwMDg3ODdhZDI5M2Q0ZjYxNjkwM2QwNmI4MzllZjBlY2ZhNg"
  },
  {
   "name": "Martin County TV (720p)",
@@ -7342,7 +7369,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d339/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMzM5OjE3OTYxMjIwODMyNDI6Y2RubGl2ZXR2LnR2Ojc2NWY1MTczYzk1YTI3OGMuOWQ3MDM3MjU2ZmE4MGI2NGFmYzIzMWUyODMxNTU0YzFhZDA3ODE0ZjdlYjMxYjg3NTM0YTI0YzVjZWRjY2Y0ZQ"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d339/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMzM5OjE3OTYyMDQ2NjE2NTI6Y2RubGl2ZXR2LnR2OjRkZDNiMWJmYmUyNjE5YTguN2E5MmUyM2RmYzQ2ZTA4MGJmYTZjZDI0MDZhMGM0ODg3YTU0OWEzOGZkMjEwZmIwYTg4Y2VmNzkzODMzZWE1NA"
  },
  {
   "name": "Matlock",
@@ -7655,7 +7682,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf30/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjMwOjE3OTYxMjIwNzI3MDQ6Y2RubGl2ZXR2LnR2OjhmNGZhYmI3ZmE3YTI3M2QuNTQ2ODMwYTlkOWJhYzk2MTA3MjEyZTJiNjRlNGVmYjA5NDExNmZjNDNhMTI1NDU3YTAzMzQ2ODQzZTgyMzBmMQ"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf30/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjMwOjE3OTYyMDQ2NDkyMTk6Y2RubGl2ZXR2LnR2OjYyMzM1ZGM0M2Q5MGU4OTUuNzhjMTI0ZTNmNzA2NTFkNjliOTk0OTJmN2JmNmIwZGM0MDM0MjkzMzk4NDQxYTc5MDRkYThjZjBjYjgzNDIxOQ"
  },
  {
   "name": "MMA TV (576p)",
@@ -7754,7 +7781,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d369/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMzY5OjE3OTYxMjIwODM2MTg6Y2RubGl2ZXR2LnR2OmE3ZWRmNjEyNzQwZmJhMmIuNjE1M2RmNTk3NzhlMGEwY2U5NTlhZDg4YTg0MWJkM2E4MWEyZmM1NzJjMzZkNzNlNWQzYWVhZWRkODdlYzZmOA"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d369/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMzY5OjE3OTYyMDQ2NjIwOTY6Y2RubGl2ZXR2LnR2OjdlZGEzZGFmNjhiM2FiZjUuMWIwMzYwYTNlYzQxYTBlYTdkZTI5YWY2MWYzYjdmYmRhN2QyNzY4NTliYjFiNWNhMzExODljNDUzNTVhODI4YQ"
  },
  {
   "name": "More True Crime",
@@ -7863,7 +7890,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf32/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjMyOjE3OTYxMjIwNzMwNjk6Y2RubGl2ZXR2LnR2OmI4NzkzMjUyYzdlNjcyMDguNDIzZGJjMjRmNzczMDU0NmUxZDBkNGM5NDZlMGI0NGY4NGVjOGU5NTNkNDA2Nzg5NDQ5MDdkZGZiNWRhZmJiYg"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf32/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjMyOjE3OTYyMDQ2NDk2NDY6Y2RubGl2ZXR2LnR2OmIyZTUzY2RlN2Q3Yjk3MDcuMTI4YTcyMTE4NDhlNGYyYTE5ZDI4ZDFiNDlkNjcxN2ZkN2E2YmIzMjI3YTA3MDBiZTkyZTM3NGIwODU1NjI2NQ"
  },
  {
   "name": "MST3K (1080p)",
@@ -8088,7 +8115,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf33/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjMzOjE3OTYxMjIwNzM0MzY6Y2RubGl2ZXR2LnR2OjY4NTgyMmRkYTM4NWQ2YjguZjQ1ZDY1NTg2MGMxMGRhMzg1MDhiNDY5Yjc0M2ZjN2ExZTlkMGJjYjYwZTc3NWQ1NDEzYzFiNmNjZWY1Y2NiOA"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf33/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjMzOjE3OTYyMDQ2NTAwMzY6Y2RubGl2ZXR2LnR2Ojg2ZThkYWVjZWNjNTZiODcuYWE1ODc2ZDAyNTBkNzQ4ZmRhZjI3Zjg4Y2RmMmFlNGJlY2FhZDJiNzJjZjMyNzM0ZGM1M2IzMGE5NTE4YzExMg"
  },
  {
   "name": "NBC (1080p)",
@@ -8215,7 +8242,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf81/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjgxOjE3OTYxMjIwNzYyNjQ6Y2RubGl2ZXR2LnR2OjkzOGI1Y2E1MmJhYmViN2UuY2M3YzY0Y2QyM2FjZWVhNmJiY2ZhYzhkODliMmU3OTdlYWQxMjliZTQwYTc1MTIzMWM5NjMwMzRjOTE0YjBiMA"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf81/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjgxOjE3OTYyMDQ2NTM0ODk6Y2RubGl2ZXR2LnR2OmMxODlkY2NiY2MzNzFkMTAuZDhlMTAyYWRmMjZiNDEwZjFlNzhhMjdhOGU3NTQwNzRmMWRiNjVmNGJlYTBmYTdjNzRiYTk1MDM3ODdiZjVmNw"
  },
  {
   "name": "NBC US",
@@ -8224,7 +8251,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cff6/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZmY2OjE3OTYxMjIwNzc2NjA6Y2RubGl2ZXR2LnR2OmY3YjJjMzk2NDU1MjlmNGUuMjRhNzA0MmVjYzE2M2Q0MWZiM2YyZDA1N2UyYjNkZDZhY2U0YjcyZmU4ODdiMjlkN2EyNWUxZDAwOTk1MzVkYg"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cff6/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZmY2OjE3OTYyMDQ2NTUxNDg6Y2RubGl2ZXR2LnR2OmY5MjJkZmFhN2NhZGI0YWMuYmIxMGE0YzU1YTYyN2NlZTI1YjkxNzBhNWZhOTE5MWEzMjU2YjljYWFlNjFmNzYxY2U0ODRhZDdmZTU4NTY4OQ"
  },
  {
   "name": "NBC WBTS-CD (1080p)",
@@ -8423,7 +8450,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf3d/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjNkOjE3OTYxMjIwNzM4MDQ6Y2RubGl2ZXR2LnR2OmM4ZDFkNGZkY2RkMjMwYjIuNTdlOWM5YjNlZTYyOTY0NzhlMjFjZGI0ZGZkZGMxZjE0MGM5NTA0OGUwOTg4ODM4NDg2M2FjOTczODNhNjE0Mg"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf3d/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjNkOjE3OTYyMDQ2NTA1ODQ6Y2RubGl2ZXR2LnR2OjI2MmU0ODhmMWNkMDUzYzYuN2M4OWFiNDRmZmE5MzMwODIzMmRlY2ZkOGRkNTcxMWNmYjg2MGYyZDIzYmZhMjJiNDdlOTU2MjhiOGZmMTkxNg"
  },
  {
   "name": "NEW K-POP (1080p)",
@@ -8570,6 +8597,24 @@
   "url": "https://mdc4.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12LH_WEST_A1/index_new.m3u8"
  },
  {
+  "name": "News12+ New Jersey (1080p) [Geo-blocked]",
+  "id": "News12PlusNewJersey.us@HD",
+  "logo": "https://i.ibb.co/qYCVcWDV/news12plus-NJ.jpg",
+  "categories": [
+   "News"
+  ],
+  "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NJ_A1/index_new.m3u8"
+ },
+ {
+  "name": "News12+ New York (1080p) [Geo-blocked]",
+  "id": "News12PlusNewYork.us@HD",
+  "logo": "https://i.ibb.co/tThKYM09/news12plus-NYC.jpg",
+  "categories": [
+   "News"
+  ],
+  "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NYC_A1/index_new.m3u8"
+ },
+ {
   "name": "Newsmax 2 (1080p)",
   "id": "Newsmax2.us@SD",
   "logo": "https://i.imgur.com/iE1izWq.png",
@@ -8694,7 +8739,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d040/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMDQwOjE3OTYxMjIwNzg2OTg6Y2RubGl2ZXR2LnR2OjhhNmE1OWRlZGI2NGI5YzIuOTcwZjBmNmI1YzYwODdiYjk3N2MzYzJiMmYyNDZiM2NkM2Q5MzUxMWUwMTAzY2JkMzFmNDA3M2IxMDhhOGRhZQ"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d040/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMDQwOjE3OTYyMDQ2NTYzNDc6Y2RubGl2ZXR2LnR2OjY5YmQ5MTc0MWY3NWUwZGYuZGQ1NDljZWJjYjZmMDMzMDZiOTRhMjBiMTRlOWIyNWM5YTdlN2M4NDYzNWEwM2M0NWMxYWE4NGNlYzAzNGJhYw"
  },
  {
   "name": "Nicktoons (United States) (720p)",
@@ -9103,15 +9148,6 @@
    "News"
   ],
   "url": "https://tgn.bozztv.com/cus01/ucur1/Payvand/index.m3u8"
- },
- {
-  "name": "PBC Tapesh TV (720p)",
-  "id": "PBCTapeshTV.us@SD",
-  "logo": "https://i.imgur.com/50JzsmH.png",
-  "categories": [
-   "General"
-  ],
-  "url": "https://iptv.tapesh.tv/tapesh/playlist.m3u8"
  },
  {
   "name": "PBC TV Channel 20 (720p)",
@@ -10074,6 +10110,15 @@
   "url": "https://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8"
  },
  {
+  "name": "RAV Espanol (720p)",
+  "id": "RAVEspanol.us@SD",
+  "logo": "https://i.imgur.com/Kout3kA.png",
+  "categories": [
+   "Undefined"
+  ],
+  "url": "https://stream.weathernationtv.com/RAVESPFreeCast_kejgeuue3876UZE/RAVESPFreeCast.m3u8"
+ },
+ {
   "name": "Rawhide",
   "id": "Rawhide.us@SD",
   "logo": "https://images.pluto.tv/channels/65660223635c3c00086c2578/colorLogoPNG.png",
@@ -10173,15 +10218,6 @@
    "Undefined"
   ],
   "url": "https://2-fss-2.streamhoster.com/pl_120/200226-1449024-1/playlist.m3u8"
- },
- {
-  "name": "Reelz (720p)",
-  "id": "Reelz.us@SD",
-  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Reelz.svg/960px-Reelz.svg.png",
-  "categories": [
-   "Documentary"
-  ],
-  "url": "https://a-cdn.klowdtv.com/live2/reelz_720p/playlist.m3u8"
  },
  {
   "name": "Reelz Famous & Infamous (1080p)",
@@ -10709,7 +10745,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d28c/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMjhjOjE3OTYxMjIwODE4Mjk6Y2RubGl2ZXR2LnR2OjgxNmNkYTAzMWU3OWI2YzEuNjA3MzMzZjM4OGFiOWNiZjA4Yjk3NDc0YTE1YzljYmExNjljNTQyMDRkYjc4MmI3YTBlNWYyODAxMWI4NmIyMw"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d28c/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMjhjOjE3OTYyMDQ2NjAwMjg6Y2RubGl2ZXR2LnR2OmExNjliNWNkOTZjNGNjYjcuZjA0ZWNjNWRjMGUzNjQ0ODQxZGQ4YzAyYzhmYTBjMTk0MDk2ZGJmMzc2ODc4OWE1YjlhZDRmZWRlMTg5NjFlMA"
  },
  {
   "name": "Showtime Family Zone (720p)",
@@ -10880,7 +10916,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d4b1/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkNGIxOjE3OTYxMjIwODM5NjQ6Y2RubGl2ZXR2LnR2OjZkN2IzNTEyNWM1ODc2MDEuMmJlMjRhYjEwYmQ3YmI3OGUwZWRmNmQyOWU1NDU0OGMyNGUzZDU4MTNiNTA2NWI2NTViYTAzZjIzNzNiODc0ZA"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d4b1/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkNGIxOjE3OTYyMDQ2NjI1MTk6Y2RubGl2ZXR2LnR2Ojk2OTJiZmU0MjRkMTU4NmIuNDNkZmUxOGVjNDk1MzRmYjE1NjBhNjY0ZDQ3YjEwZjM2ZmE3NDQxZmYxZDAzYjc1ZTllMjliMzM4N2EyMWQ5Yg"
  },
  {
   "name": "Space Science Now (1080p) [Geo-blocked]",
@@ -10962,7 +10998,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d4b3/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkNGIzOjE3OTYxMjIwODQzMDg6Y2RubGl2ZXR2LnR2OjNkYTFmM2Y5OWU2YjgyODAuYzE4YmQxZmEwYzcyOTRjZWI5MzRmMzQ5NzE3ZDc0ZDNhZmZmNmE4N2UyNzE0ZmZhMjFkNDkyY2I3NzU0MmQyMA"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d4b3/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkNGIzOjE3OTYyMDQ2NjI5MTk6Y2RubGl2ZXR2LnR2Ojk3ZGVkM2RlNTkyNGYxMDMuMGE0OTc5ZjJlMDc5NjUzNTA5Yjk0MWM0ZTNlNjcxZjE2ZTE5ZjdhODg5OGE0MGU1NjU1ODcyYjg4ODEyOWZhNw"
  },
  {
   "name": "SPTV (360p)",
@@ -11326,7 +11362,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d07b/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMDdiOjE3OTYxMjIwNzk3NDQ6Y2RubGl2ZXR2LnR2OjY1MjEzM2JlNjJkMDE5YjguZDEwMzIyNzk5NTY2YTk1MTk0MTk3MjBkMDAwMWE1NjcxMDFjZDg5N2U1YWYxZDBmM2ZmMzgzMzMxODJlMWM3OQ"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d07b/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMDdiOjE3OTYyMDQ2NTc1MzI6Y2RubGl2ZXR2LnR2Ojc5OTk1YTcwNDYzNmVkMzAuNTg2NDc3MmM5YjdmODlkYzY4MjI0ZDg5NWRmZTI5YjY1ZDcxNjEwYTgxOGJmZTQ0YjkwNGI3NWQ0YTJiNDllZg"
  },
  {
   "name": "TBS West (720p) [Geo-blocked]",
@@ -11356,15 +11392,6 @@
    "Movies"
   ],
   "url": "https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8"
- },
- {
-  "name": "TCT (1080p)",
-  "id": "TCT.us@SD",
-  "logo": "https://i.imgur.com/J5iRMgi.png",
-  "categories": [
-   "Undefined"
-  ],
-  "url": "https://cdn.jwplayer.com/live/broadcast/frRD2nUK.m3u8"
  },
  {
   "name": "TED (1080p)",
@@ -11490,7 +11517,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf53/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjUzOjE3OTYxMjIwNzQxNjI6Y2RubGl2ZXR2LnR2OjE1N2M1NjNiOTMwNjM5MjcuZmRhMDg4Y2FiOWFmZTExZDQzNjY3ODc2MjYxZDc1ZGM0MmQxNzUzNWM0NDQ3NzEyZTc2MjU2ZDVjNDBhOTViYw"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf53/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjUzOjE3OTYyMDQ2NTA5OTA6Y2RubGl2ZXR2LnR2OjM3NjNmOThmZDIxMDQyMmEuMGJjNjUyYzE0Y2QyNWYxMzcwNjk0ZTlkMDc2MGI2NzQ2ZGNmNDExZDU3NjQ4Yjk5YThkNmE3YTAxMjJhZmUzMg"
  },
  {
   "name": "Teve Vida Network (480p) [Not 24/7]",
@@ -11964,7 +11991,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d085/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMDg1OjE3OTYxMjIwODAwODg6Y2RubGl2ZXR2LnR2Ojk2MDQ1OGMzMWM3ZmNiOTguMzViMWQ2NDNhNTY5Y2VlZWFkODhjOWU4ZDNlYjFlMDA2NGYzNDU3ZDJhYWYwNTQ5ODc0MjNlY2I1MzY4YmIxMA"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d085/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMDg1OjE3OTYyMDQ2NTc5OTI6Y2RubGl2ZXR2LnR2Ojg2M2Y3ZjljNTAyZjE4MjAuOTI1MWVkOTAzM2ZmNGVlYjUxOTY3OGVlYzFmZWYzNGEwMjQ0OWZlMGUyOTI4ODIzMThmNWU1ZDg3OGYyYjE4ZQ"
  },
  {
   "name": "TLN KQSL (720p)",
@@ -12027,7 +12054,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d02c/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMDJjOjE3OTYxMjIwNzgwMDQ6Y2RubGl2ZXR2LnR2OjU4NTI4MjFkNGRkN2ViNTAuZTg4NDRlZjRhMGZlYTZlZWMzYTczZWQ1ZmUyMmE5YmVjZGM3OTg0ZTJkNzFiMmY0NDcxYzNkMzg1Y2NjZTk3Zg"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d02c/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMDJjOjE3OTYyMDQ2NTU1NTM6Y2RubGl2ZXR2LnR2OmYzZTAzZDVjYmZlOWQyYTkuODUxZWYxZDBlY2U1ZGEyNTk2MDg4MjdkMTA3MDNlNThjYzZkNDc4MjEzNDAxMzljMTNjYzEyNTJmY2QzZmY4OQ"
  },
  {
   "name": "TODAY All Day (1080p)",
@@ -12126,7 +12153,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d154/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMTU0OjE3OTYxMjIwODExMzk6Y2RubGl2ZXR2LnR2OmY2YmRjZmM0NWNlNzgyYTAuMzI3NDNhYTljMTQyMjdlMGI4YjJiMTI5MTI3YmNiYmY1OTNjYzQ1NmRlNjU0M2JiOGVhNTI0NjljZGUxYTUzZg"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d154/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMTU0OjE3OTYyMDQ2NTkyMTk6Y2RubGl2ZXR2LnR2OjE2MDUyNzc0ZGJlNzM1OTYuYzkzNmI2ZmU4MGMxNTBhYzhlNWVlYjg0YjAyY2IwNmE3Yjc0YjAyNTVjYTljYjcxODcyZDg5YzgzZmRiNDY2Ng"
  },
  {
   "name": "Tribeca Channel (1080p) [Geo-blocked]",
@@ -12144,7 +12171,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d089/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMDg5OjE3OTYxMjIwODA0NDA6Y2RubGl2ZXR2LnR2OjFmNDAxYTNjNzdkZmZkMGMuNjIxM2ViOWMxOTIyYzFlNjE5YTBhOWZmZjE1ZjMwNzQyYmFiOGNmZWY1OGU5ZTY0NDZlN2IzYzE3MGZmODc1Mw"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d089/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMDg5OjE3OTYyMDQ2NTg0MDY6Y2RubGl2ZXR2LnR2OmVlNWYzNWZhNjk1YjQ5ZTkuY2E0MzkwZWEwODQ5OWU0ODk1NmFhM2JhZGM3MzQ5ZTMwZDVkMjg4OGU1YjA0ZGY0YTVjNDhhMTU3OWE2Mjc1YQ"
  },
  {
   "name": "True Crime Network (1080p) [Geo-blocked]",
@@ -12207,7 +12234,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ce69/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZTY5OjE3OTYxMjIwNjcyOTk6Y2RubGl2ZXR2LnR2OjIyYzljYTA2NmIxNzZiMjcuYzY1MWQyZWE5ZGQ1ZGE3Zjk1NzBhYWU5NjU5MmEyYjVjZWRkY2VjODhhOTcwNzVhMWJhMzlmZmMwYzc4ZmE3Yw"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ce69/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZTY5OjE3OTYyMDQ2NDI2OTI6Y2RubGl2ZXR2LnR2OmY1NzBjODhiZDU5MGY4NjMuN2RlYzJmOWRiZmE0YjY4OGE4NDc3MzI1ZjY2YjU3ZTM0MDI3NWUzN2JkZGYyZjBiZmVmOGFmMTZiYzAxMzE4NQ"
  },
  {
   "name": "Turismo HD (720p) [Not 24/7]",
@@ -12261,7 +12288,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d032/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMDMyOjE3OTYxMjIwNzgzNTU6Y2RubGl2ZXR2LnR2OjhhZjQ1ZDQxNzdlNTVhY2MuN2ZlNTBmOWIxZTMwYTdiZTJlZTIwNjMxMWNmMjBhNmIzNzA2NmUwNjdjMGFkYTdjY2FiNGNmZmY0ODQ5ZTVhYg"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d032/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMDMyOjE3OTYyMDQ2NTU5NTU6Y2RubGl2ZXR2LnR2OjZlZTZkZTExNTRkOGRlY2YuYmNiOGFhZDY5MzI1MTg1OTZiYmNhNTM3ZTVhYWY1NDVlZDg3ZTVjZDk0N2VjODk4MDU3NTMyNzQ2OWJlYTMxOA"
  },
  {
   "name": "TV Quisqueya (720p)",
@@ -12597,15 +12624,6 @@
   "url": "https://edge-f.swagit.com/live/sanantoniotx/live-1-a/playlist.m3u8"
  },
  {
-  "name": "TVSA Public Channel (720p)",
-  "id": "TVSAPublicChannel.us@SD",
-  "logo": "https://i.imgur.com/3Om5TUc.png",
-  "categories": [
-   "General"
-  ],
-  "url": "https://edge-f.swagit.com/live/sanantoniotx/live-2-a/playlist.m3u8"
- },
- {
   "name": "TyC Sports USA",
   "id": "TyCSportsUSA.ar@SD",
   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png",
@@ -12702,7 +12720,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d04a/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMDRhOjE3OTYxMjIwNzkzOTc6Y2RubGl2ZXR2LnR2OjM0MTZiZWMwYjQ4M2ViYmQuNDQ3NDNkNDAxYTE3NDFjNzQxYWZhMGUwZWI3YmViZmM0NjM4ZGQzYmNmNWM3YzMyZDg0YzlhMzg1MGZlZDA4ZA"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d04a/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMDRhOjE3OTYyMDQ2NTcxNDQ6Y2RubGl2ZXR2LnR2OjYyY2RhMmQ5MmQ2ZGVhMTIuNmM5M2I5MDliNzdhYzRjZmFiN2QzYzk3OTBhNzk5YzFiNjQyZDhhYjY4ZmNmYmU5YWY1MjU1ZDg5MDRkZTc5Ng"
  },
  {
   "name": "Univision (1080p) [Geo-blocked]",
@@ -12777,7 +12795,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTYxMjIwNzUyMzE6Y2RubGl2ZXR2LnR2OjBlNzZjMmVlN2Y3NDlmOTcuY2RlZjQzYzFkOGMyYjkxYzJhNTZjZGM5ZTZiZGU2Y2RiODY2ZDNhMTU4MzZlYjdiOTg0MzY2MmZlNDgzZTVjMA"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTYyMDQ2NTIyNjI6Y2RubGl2ZXR2LnR2OjFjMGViOTE3NmM2ZTUwOGMuMGQyYTA1YjlhYWMyYTFjYmI2NDkxZWQ4ZDU5MmY3ODU2MTQyOGE2M2FjMzVhZGIxZjIwNTQxNzE4ZjMyZjMwMQ"
  },
  {
   "name": "USA TODAY (1080p)",
@@ -12834,6 +12852,51 @@
   "url": "https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8"
  },
  {
+  "name": "Vevo '70s (1080p)",
+  "id": "Vevo70s.us@SD",
+  "logo": "https://images.pluto.tv/channels/5f32f26bcd8aea00071240e5/featuredImage.jpg",
+  "categories": [
+   "Music"
+  ],
+  "url": "https://d341pfs1smb2ef.cloudfront.net/Vevo_70s.m3u8"
+ },
+ {
+  "name": "Vevo '80s (1080p)",
+  "id": "Vevo80s.us@SD",
+  "logo": "https://images.pluto.tv/channels/5fd7b8bf927e090007685853/featuredImage.jpg",
+  "categories": [
+   "Music"
+  ],
+  "url": "https://d3svsvgc81yfe1.cloudfront.net/Vevo_80s.m3u8"
+ },
+ {
+  "name": "Vevo '90s (1080p)",
+  "id": "Vevo90s.us@SD",
+  "logo": "https://images.pluto.tv/channels/5fd7bb1f86d94a000796e2c2/featuredImage.jpg",
+  "categories": [
+   "Music"
+  ],
+  "url": "https://d29u7uq3k6xqk0.cloudfront.net/Vevo_90s.m3u8"
+ },
+ {
+  "name": "Vevo 2K (1080p)",
+  "id": "Vevo2K.us@SD",
+  "logo": "https://images.pluto.tv/channels/5fd7bca3e0a4ee0007a38e8c/featuredImage.jpg",
+  "categories": [
+   "Music"
+  ],
+  "url": "https://d3150hggbcolbo.cloudfront.net/Vevo_2K.m3u8"
+ },
+ {
+  "name": "Vevo Country",
+  "id": "VevoCountry.us@SD",
+  "logo": "https://images.pluto.tv/channels/5da0d75e84830900098a1ea0/featuredImage.jpg",
+  "categories": [
+   "Music"
+  ],
+  "url": "https://jmp2.uk/plu-5da0d75e84830900098a1ea0.m3u8"
+ },
+ {
   "name": "Vevo Hip Hop (1080p)",
   "id": "VevoHipHop.us@SD",
   "logo": "https://i.imgur.com/Lbc9cYw.png",
@@ -12852,6 +12915,15 @@
   "url": "https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8"
  },
  {
+  "name": "Vevo Pop (1080p)",
+  "id": "VevoPop.us@SD",
+  "logo": "https://i.imgur.com/dZHktKR.png",
+  "categories": [
+   "Music"
+  ],
+  "url": "https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8"
+ },
+ {
   "name": "Vevo R&B (1080p)",
   "id": "VevoRB.us@SD",
   "logo": "https://images.pluto.tv/channels/5da0d83f66c9700009b96d0e/featuredImage.jpg",
@@ -12859,6 +12931,15 @@
    "Music"
   ],
   "url": "https://d1hf773q57zx9s.cloudfront.net/Vevo_R_B.m3u8"
+ },
+ {
+  "name": "Vevo Retro Rock (1080p)",
+  "id": "VevoRetroRock.us@SD",
+  "logo": "https://i.imgur.com/H1Aap4E.png",
+  "categories": [
+   "Music"
+  ],
+  "url": "https://d2hdqrshyzxswl.cloudfront.net/Vevo_Retro_Rock.m3u8"
  },
  {
   "name": "Vevo True School Hip-Hop",
@@ -13218,7 +13299,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf58/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjU4OjE3OTYxMjIwNzQ1MDY6Y2RubGl2ZXR2LnR2OmUwMzRjMzc1Y2UwZDI5ZDAuYWMzY2I3OGU4MGE0NWMwM2VkYjYzYmMxNzhlYWQ0OWIxNjNkZmQyYzMxOGVhZTY2YmNlZTJkZDBhNjEyZmY0Mg"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf58/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjU4OjE3OTYyMDQ2NTEzODM6Y2RubGl2ZXR2LnR2OjhkMTNlMzAxODMyOWEyNzUuZTA1MzViMmFhMDRkN2MzZDQ0NjYxY2Q5YjgxYmI2MzU1YzI0YzBjYWI3NDQ0MzJkM2YwYmRhOGUwNGVhYzg5Zg"
  },
  {
   "name": "Willow Sports (1080p)",
@@ -13389,7 +13470,7 @@
   "categories": [
    "CDNLive"
   ],
-  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf5e/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjVlOjE3OTYxMjIwNzQ4NzI6Y2RubGl2ZXR2LnR2OjcxNzUzM2M1NTcwMzJiNjYuN2U0NjU0MGZjYzY4Y2FlY2ZmNGJkNjk2YzdjOGZhNzFjZTA3MzhkNmRlMDkxNDU1MTA1NGJmNTNhNDBhYTU2OA"
+  "url": "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf5e/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjVlOjE3OTYyMDQ2NTE4MDI6Y2RubGl2ZXR2LnR2OmM4Y2Q5NGQxN2RiZDk5YmEuMWQxMDVkZjM0OWJjZDhiMzJhNGExMWQ4YjM4ZTkzMjRjYjgzMjU5NGZjNGNmMWRlODAyMjc3ZDYyMWVmNjUzNQ"
  },
  {
   "name": "WWON-TV Channel 48",
